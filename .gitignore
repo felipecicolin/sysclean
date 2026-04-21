@@ -1,0 +1,7 @@
+coverage.out
+coverage
+coverage.html
+cpu.out
+mem.out
+trace.out
+.gotmp/
